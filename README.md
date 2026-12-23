@@ -133,16 +133,19 @@ Full-stack web application focused on calisthenics and fitness management.
 
 ---
 
-# 📚 Currently Learning
+## 📚 Continuous Learning & Research
 
-- Large Language Models (LLMs)
-- AI Agents
-- LangChain
-- Google ADK
-- MLOps
-- Cloud Architecture
+- Advanced AI Agent Architectures
+- Multi-Agent Systems
+- Google Agent Development Kit (ADK)
+- Advanced RAG & Retrieval Optimization
+- LLMOps & MLOps
+- AI Evaluation, Security & Observability
+- Scalable Cloud Architecture
+- Software Architecture & System Design
 
 ---
+
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ricardo_Alarcón-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-alarc%C3%B3n)
@@ -159,16 +162,16 @@ Full-stack web application focused on calisthenics and fitness management.
 
 ---
 
-# 📍 About Me
+## 📍 About Me
 
-📍 Santiago, Chile
+- 📍 Santiago, Chile
+- 🏅 Certified Generative AI Black Belt
+- 🧠 AI Application Developer
+- 🎓 Data Scientist
+- 📊 Data Analyst
+- 💻 Full Stack Developer
+- 🏢 Founder of [Vytronix SpA](https://vytronix.cl)
 
-🎓 Data Scientist
-
-📊 Data Analyst
-
-💻 Full Stack Developer
-
-🚀 Building intelligent software and data-driven solutions.
+**Building intelligent software, AI-powered applications and data-driven solutions.**
 
 
