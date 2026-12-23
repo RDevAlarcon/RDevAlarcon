@@ -98,26 +98,40 @@ SkillNest | Accenture | Cámara Chilena de Inteligencia Artificial
 
 ## 📌 Featured Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=tensorflow&logoColor=orange)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+### 🧠 [VyOps — AI Municipal Assistant](https://github.com/RDevAlarcon/vyops)
 
-### 📊 Portfolio Data Science
+Intelligent municipal document assistant based on RAG, with source citations, human oversight, security controls and traceability.
 
-Data Science portfolio with SQL, Python, Machine Learning and Tableau projects.
+- Python, Gemini, LangChain, LangGraph, ChromaDB, FastAPI & Docker.
+- 628 automated tests passed.
+- 100/100 technical evaluation.
+- SkillNest Black Belt Capstone Project.
 
-### 🤖 Vytronix Agente AI
+[Watch Demo](https://youtu.be/_7bRYbdrOoE)
 
-AI agents and business automation platform.
+### 🩸 HemoFlow Network
+
+Multi-center blood bank management prototype focused on inventory, compatibility, expiration alerts and inter-center coordination.
+
+Developed for the UC CHRISTUS AI Build Day challenge.
+
+### 🤖 VyAssistant
+
+Intelligent assistants and business process automation, integrating AI agents with business applications and external services.
 
 ### ⚙️ Vytronix AI Engine
 
 Intelligent automation and AI workflows for business solutions.
 
+### 📊 Portfolio Data Science
+
+Data Analytics, Business Intelligence and Machine Learning projects using Python, SQL, Power BI and Tableau.
+
 ### 💪 Smartcalis
 
-Web application focused on calisthenics and fitness management.
+Full-stack web application focused on calisthenics and fitness management.
+
+---
 
 # 📚 Currently Learning
 
