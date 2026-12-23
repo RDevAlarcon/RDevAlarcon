@@ -13,6 +13,21 @@ Actualmente enfocado en:
 
 ---
 
+## Certifications & Education
+
+### Generative AI Development — Black Belt
+
+SkillNest | Accenture | Cámara Chilena de Inteligencia Artificial
+
+- 190 horas de formación especializada.
+- Certificación Cinturón Negro (Black Belt).
+- Calificación máxima: 7,0/7,0 en los 3 Gates
+  y todas las actividades Core.
+- Desarrollo de soluciones de IA generativa end-to-end.
+- Proyecto Capstone: VyOps.
+  
+---
+
 ## 🚀 Tech Stack
 
 ### 📊 Data Science & Analytics
@@ -109,8 +124,6 @@ Web application focused on calisthenics and fitness management.
 📊 Data Analyst
 
 💻 Full Stack Developer
-
-🤖 AI Enthusiast
 
 🚀 Building intelligent software and data-driven solutions.
 
