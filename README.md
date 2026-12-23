@@ -1,15 +1,21 @@
 ﻿# 👋 Hola, soy Ricardo Alarcón
 
-💡 **Data Analyst & Full Stack Developer** Diseño y desarrollo soluciones basadas en datos que combinan **análisis de datos, aprendizaje automático, inteligencia artificial y desarrollo *full-stack*** para resolver problemas empresariales reales.
+**Data Analyst | AI Application Developer | Full Stack Developer**
+
+Fundador de **Vytronix SpA** y certificado **Black Belt en Desarrollo con IA Generativa**.
+
+Diseño y desarrollo soluciones tecnológicas que integran análisis de datos, inteligencia artificial generativa, aprendizaje automático y desarrollo full-stack para resolver problemas empresariales reales.
 
 Actualmente enfocado en:
 
+- 🧠 Generative AI & Large Language Models (LLMs)
+- 🤖 AI Agents & RAG Architectures
 - 📊 Data Analytics & Business Intelligence
-- 🤖 Machine Learning & Deep Learning
-- 🧠 Artificial Intelligence
-- ⚙️ Process Automation
+- 📈 Machine Learning & Deep Learning
+- ⚙️ Intelligent Process Automation
 - 🌐 Full Stack Development
 - 📱 Mobile Applications
+- ☁️ Cloud Architecture & DevOps
 
 ---
 
